@@ -1,0 +1,13 @@
+parameters:
+    level: max
+    paths:
+        - src
+    treatPhpDocTypesAsCertain: false
+    checkMissingIterableValueType: true
+    excludePaths:
+        - vendor
+    reportUnmatchedIgnoredErrors: false
+    ignoreErrors:
+        -
+            message: '#Cannot cast mixed to (string|int)\.#'
+            path: src/Model/Response/
